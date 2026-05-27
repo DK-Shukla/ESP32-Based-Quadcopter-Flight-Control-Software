@@ -1,0 +1,13 @@
+## ⚙️ Software Workflow
+
+LiteWing App
+     ↓
+UDP Packet Reception
+     ↓
+ESP32 Packet Parsing
+     ↓
+Flight Mixing Algorithm
+     ↓
+PWM Signal Generation
+     ↓
+Motor Control
